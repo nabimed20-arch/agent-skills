@@ -7,7 +7,9 @@
 <meta name="description" content="Clinique dentaire à Oran depuis 2008 : implants, All-on-6, implants zygomatiques, greffe osseuse, facettes e.max. Laboratoire sur place. Devis par WhatsApp.">
 <link rel="canonical" href="https://drnabi-couturesmile.com/">
 <link rel="alternate" hreflang="fr" href="https://drnabi-couturesmile.com/">
-<link rel="alternate" hreflang="ar" href="https://drnabi-couturesmile.com/arabe.html">
+<link rel="alternate" hreflang="en" href="https://drnabi-couturesmile.com/en.html">
+<link rel="alternate" hreflang="ar" href="https://drnabi-couturesmile.com/ar.html">
+<link rel="alternate" hreflang="x-default" href="https://drnabi-couturesmile.com/en.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Couture Smile">
@@ -58,21 +60,57 @@ p{margin:0 0 12px}
 .nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px;padding-inline:max(5vw,16px);max-width:none}
 .brand,.links a,.nav .btn{white-space:nowrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:17px}
-.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#fff}
-.links{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
+.brand img{flex:none;width:40px;height:40px;border-radius:50%;object-fit:cover;background:#fff}
+.links{display:flex;gap:22px;margin-inline-start:auto;font-weight:500;font-size:15px}
 .links a{text-decoration:none;opacity:.88}
 .links a:hover{opacity:1;text-decoration:underline}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .menu{display:none;position:relative}
 .menu summary{list-style:none;cursor:pointer;min-height:42px;min-width:44px;display:grid;place-items:center;border:1.5px solid #ffffff80;border-radius:999px;padding:0 14px;font-weight:700;font-size:14px}
 .menu summary::-webkit-details-marker{display:none}
-.menu div{position:absolute;right:0;top:52px;background:#fff;color:#0f1a2b;border-radius:14px;padding:8px;min-width:230px;box-shadow:0 12px 30px #0003;display:grid}
+.menu div{position:absolute;inset-inline-end:0;top:52px;background:#fff;color:#0f1a2b;border-radius:14px;padding:8px;min-width:230px;box-shadow:0 12px 30px #0003;display:grid}
 .menu a{padding:10px 12px;text-decoration:none;border-radius:8px}
 .menu a:hover{background:#e8eef9}
-@media(max-width:1100px){.links{display:none}.menu{display:block;margin-left:auto}}
+@media(max-width:1100px){.links{display:none}.menu{display:block}}
 @media(max-width:420px){.nav .wrap{gap:10px}.brand{font-size:15px;gap:8px}.brand img{width:34px;height:34px}.nav .btn{padding:0 14px;font-size:14px}}
 .nav .short{display:none}
 @media(max-width:520px){.nav .long{display:none}.nav .short{display:inline}}
+.lang{display:flex;gap:2px;border:1.5px solid #ffffff59;border-radius:999px;padding:3px}
+.lang a{text-decoration:none;font-size:13px;font-weight:700;padding:5px 9px;border-radius:999px;opacity:.85}
+.lang a[aria-current]{background:#fff;color:var(--sea);opacity:1}
+@media(max-width:1100px){.lang{margin-inline-start:auto}}
+@media(max-width:420px){.lang a{padding:5px 7px}.brand .bt{display:none}}
+.clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #ffffff40;border-bottom:1px solid #ffffff40;margin-bottom:44px}
+.clock div{padding-block:16px;padding-inline-end:20px}
+.clock span{display:block;font-size:14px;opacity:.75}
+.clock b{font:400 clamp(28px,3.4vw,40px)/1.1 "DM Serif Display",serif;white-space:nowrap}
+.clock .open::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#5ee08f;margin-inline-end:10px;vertical-align:middle}
+.clock .shut::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#ffb4a3;margin-inline-end:10px;vertical-align:middle}
+.planner{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start}
+.picks{display:grid;gap:8px}
+.picks button{display:flex;align-items:center;gap:14px;min-height:52px;padding:8px 16px 8px 10px;border-radius:12px;border:1.5px solid #ffffff40;background:transparent;color:#fff;font:600 16px Manrope,sans-serif;text-align:start;cursor:pointer}
+.picks button i{flex:none;width:22px;height:30px;border-radius:5px 5px 45% 45%/5px 5px 30% 30%;background:linear-gradient(180deg,var(--c1),var(--c3))}
+.picks button:hover{border-color:#fff}
+.picks button[aria-pressed=true]{background:#fff;color:var(--sea);border-color:#fff}
+.plan{background:#ffffff12;border:1px solid #ffffff30;border-radius:18px;padding:clamp(18px,3vw,32px)}
+.plan h3{font-size:clamp(26px,3vw,34px)}
+.plan .sum{opacity:.85;margin:8px 0 22px}
+.seq{display:flex;align-items:stretch;gap:6px;min-height:92px;margin-bottom:22px}
+.seq .stay{background:#fff;color:var(--sea);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;min-width:92px}
+.seq .stay.opt{background:transparent;color:#fff;border:2px dashed #ffffff8c}
+.seq .stay b{font-size:15px;white-space:nowrap}
+.seq .stay small{font-size:13px;line-height:1.3}
+.seq .gap{flex:0 0 auto;width:clamp(70px,12vw,130px);display:grid;place-items:center;text-align:center;font-size:13px;opacity:.85;background:repeating-linear-gradient(90deg,#ffffff40 0 6px,transparent 6px 12px) center/100% 2px no-repeat;padding:0 4px}
+.seq .gap span{background:var(--sea);padding:2px 6px}
+.plan ol{margin:0;padding-inline-start:20px}
+.plan li{padding:4px 0}
+.plan .cta{margin-top:22px}
+.prep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:56px;padding-top:32px;border-top:1px solid #ffffff40}
+.prep h3{font:700 17px/1.3 Manrope,sans-serif;margin-bottom:8px}
+.prep p{opacity:.85;font-size:15px}
+.journey .fine{opacity:.75;font-size:14px;margin-top:28px}
+@media(max-width:860px){.planner{grid-template-columns:minmax(0,1fr)}.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.prep{grid-template-columns:repeat(2,minmax(0,1fr))}.clock{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.clock div:last-child{grid-column:1/-1;border-top:1px solid #ffffff26}}
+@media(max-width:560px){.seq{flex-direction:column}.seq .gap{width:auto;min-height:40px;background:repeating-linear-gradient(180deg,#ffffff40 0 6px,transparent 6px 12px) center/2px 100% no-repeat}.prep{grid-template-columns:minmax(0,1fr)}.picks button{font-size:15px}}
 section[id]{scroll-margin-top:68px}
 #faq{scroll-margin-top:92px}
 .skip{position:absolute;left:-999px}
@@ -86,7 +124,7 @@ section[id]{scroll-margin-top:68px}
 .facts{display:grid;gap:0;border-top:1px solid #ffffff40}
 .facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff40}
 .facts dt{opacity:.75;flex-shrink:0}
-.facts dd{margin:0;font-weight:700;text-align:right}
+.facts dd{margin:0;font-weight:700;text-align:end}
 /* shade guide */
 .guide{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);align-items:end}
 .tab{position:relative;display:block;text-decoration:none;color:#3b2f22;padding-top:54px;transition:transform .35s ease}
@@ -129,7 +167,7 @@ section[id]{scroll-margin-top:68px}
 .doc .role{color:var(--sea);font-weight:700;margin:8px 0 12px}
 :root[data-theme=dark] .doc .role{color:#8fb4ff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .doc .role{color:#8fb4ff}}
-.doc ul{padding-left:18px;margin:0;color:var(--soft);font-size:15px}
+.doc ul{padding-inline-start:18px;margin:0;color:var(--soft);font-size:15px}
 .lab{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft)}
 @media(max-width:960px){.docs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.doc{grid-template-columns:minmax(0,1fr)}.doc img{max-width:220px}}
@@ -186,16 +224,16 @@ footer a:hover{opacity:1;text-decoration:underline}
 <a class="skip" href="#soins">Aller au contenu</a>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="https://drnabi-couturesmile.com/assets/images/logo.jpg" alt="" width="40" height="40">Couture Smile</a>
+    <a class="brand" href="#top"><img src="https://drnabi-couturesmile.com/assets/images/logo.jpg" alt="Couture Smile" width="40" height="40"><span class="bt">Couture Smile</span></a>
     <nav class="links" aria-label="Navigation principale">
       <a href="#soins">Traitements</a>
       <a href="#atelier">Laboratoire</a>
       <a href="#equipe">Équipe</a>
       <a href="#diaspora">Patients de l'étranger</a>
       <a href="#faq">FAQ</a>
-      <a href="arabe.html" lang="ar">العربية</a>
     </nav>
-    <details class="menu"><summary aria-label="Menu">Menu</summary><div><a href="#soins">Traitements</a><a href="#atelier">Laboratoire</a><a href="#equipe">Équipe</a><a href="#diaspora">Patients de l'étranger</a><a href="#faq">FAQ</a><a href="#devis">Demande de devis</a><a href="arabe.html" lang="ar">العربية</a></div></details>
+    <div class="lang" aria-label="Langue"><a aria-current="page" href="index.html" lang="fr">FR</a><a href="en.html" lang="en">EN</a><a href="ar.html" lang="ar">عربي</a></div>
+    <details class="menu"><summary aria-label="Menu">Menu</summary><div><a href="#soins">Traitements</a><a href="#atelier">Laboratoire</a><a href="#equipe">Équipe</a><a href="#diaspora">Patients de l'étranger</a><a href="#faq">FAQ</a><a href="#devis">Demande de devis</a></div></details>
     <a class="btn main" href="#devis"><span class="long">Demander un devis</span><span class="short">Devis</span></a>
   </div>
 </header>
@@ -338,15 +376,28 @@ footer a:hover{opacity:1;text-decoration:underline}
 <section class="band journey" id="diaspora">
   <div class="wrap">
     <div class="head">
-      <h2>Vous habitez en France, en Belgique ou en Espagne ?</h2>
-      <p>Beaucoup de nos patients viennent de l'étranger. Voici comment se déroule en général une réhabilitation complète, du premier message à la pose définitive.</p>
+      <h2>Où que vous viviez, votre traitement se prépare à distance</h2>
+      <p>Une grande partie de nos patients vit en Europe ou plus loin. Le diagnostic commence sur WhatsApp ; vous ne venez à Oran que pour les étapes qui demandent votre présence, au fauteuil.</p>
     </div>
-    <div class="line">
-      <div class="stop"><span class="dot"></span><div class="when">Avant</div><h3>Étude à distance</h3><p>Envoyez vos photos et radios par WhatsApp. Vous recevez un premier avis et un devis estimatif, à confirmer après le scanner 3D.</p></div>
-      <div class="stop"><span class="dot"></span><div class="when">5 à 7 jours</div><h3>Premier séjour</h3><p>Scanner, chirurgie et pose des dents provisoires fixes.</p></div>
-      <div class="stop"><span class="dot"></span><div class="when">10 à 15 jours</div><h3>Deuxième séjour, environ 4&nbsp;mois plus tard</h3><p>Empreintes, essayages et pose du bridge définitif.</p></div>
-      <div class="stop"><span class="dot"></span><div class="when">3 à 5 jours</div><h3>Troisième séjour si besoin</h3><p>Ajustements, puis suivi par WhatsApp depuis chez vous.</p></div>
+    <div class="clock" aria-live="off">
+      <div><span>Heure à Oran</span><b id="tOran">--:--</b></div>
+      <div><span id="tHereL">Chez vous</span><b id="tHere">--:--</b></div>
+      <div><span>Clinique</span><b id="tState">Du samedi au jeudi, 9&nbsp;h à 21&nbsp;h</b></div>
     </div>
+    <div class="planner">
+      <div>
+        <h3 style="margin-bottom:14px">Combien de séjours à Oran&#8239;?</h3>
+        <div class="picks" id="picks" role="group" aria-label="Choisissez un traitement"></div>
+      </div>
+      <div class="plan" id="plan" aria-live="polite"></div>
+    </div>
+    <div class="prep">
+      <div><h3>1. Envoyez votre dossier</h3><p>Une photo de face en souriant, une photo dents serrées, et votre radio panoramique ou votre scanner si vous en avez un.</p></div>
+      <div><h3>2. Recevez un avis</h3><p>Le praticien concerné étudie votre cas et vous propose un plan et un devis estimatif, confirmé après le scanner 3D à la clinique.</p></div>
+      <div><h3>3. Fixez vos dates</h3><p>La clinique est au centre-ville, près du rond-point de la Wilaya, à une vingtaine de minutes de l'aéroport international d'Oran Ahmed Ben Bella.</p></div>
+      <div><h3>4. Rentrez suivi</h3><p>Vous repartez avec votre passeport implantaire, lisible par tout dentiste, et un suivi par WhatsApp depuis chez vous.</p></div>
+    </div>
+    <p class="fine">Patients de nationalité étrangère : renseignez-vous auprès du consulat d'Algérie de votre pays sur les conditions de visa avant de réserver. Les durées indiquées sont celles d'un déroulement habituel ; votre plan est confirmé après examen.</p>
   </div>
 </section>
 
@@ -358,6 +409,10 @@ footer a:hover{opacity:1;text-decoration:underline}
       <div class="pair">
         <label for="nom">Nom et prénom<input id="nom" name="nom" autocomplete="name" required aria-describedby="err"></label>
         <label for="tel">Téléphone (WhatsApp)<input id="tel" name="tel" type="tel" autocomplete="tel" required aria-describedby="err" placeholder="+213 … / +33 …"></label>
+      </div>
+      <div class="pair">
+        <label for="pays">Pays de résidence<input id="pays" name="pays" autocomplete="country-name" placeholder="France, Canada, Qatar…"></label>
+        <label for="dates">Période de séjour envisagée<input id="dates" name="dates" placeholder="Ex. vacances d'été"></label>
       </div>
       <label for="type">Votre demande
         <select id="type" name="type">
@@ -429,6 +484,50 @@ footer a:hover{opacity:1;text-decoration:underline}
   const heroObs = new IntersectionObserver(([e]) => wa.classList.toggle('on', !e.isIntersecting));
   heroObs.observe(document.querySelector('.hero'));
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => a.closest('details').open = false));
+  const L = {
+    lc: 'fr-FR', open: 'Ouverte en ce moment', shut: 'Fermée en ce moment', here: 'Chez vous',
+    total: n => `Environ ${n} jours sur place au total.`, ask: 'Demander mon plan',
+    msg: t => `Bonjour, je vis à l'étranger et je souhaite un plan de traitement : ${t}.`
+  };
+  const P = [
+    {id:'facettes', c:['#ffffff','#ebe3d2'], name:'Facettes e.max', sum:'Un seul séjour : le sourire est simulé, préparé, essayé puis posé.',
+     seq:[{d:'≈ 10 jours', n:10, t:'Simulation, essayages, pose'}], list:['Envoyez des photos de votre sourire','Séjour d’environ 10 jours','Contrôle à distance par photos']},
+    {id:'implant', c:['#fbf7ee','#e2cfa9'], name:'Implant unitaire', sum:'Deux passages : la pose de l’implant, puis la couronne après la cicatrisation.',
+     seq:[{d:'Séjour 1', t:'Pose de l’implant'},{gap:'≈ 2 mois chez vous'},{d:'Séjour 2', t:'Couronne zircone'}], list:['Pose guidée de 10 à 15 minutes','Environ deux mois de cicatrisation','Couronne fabriquée dans notre laboratoire','Durée de chaque séjour précisée avec le devis']},
+    {id:'allon6', c:['#f9f2e3','#d9bf8e'], name:'All-on-6', sum:'Deux séjours, parfois trois. Vous repartez du premier avec des dents fixes provisoires quand la stabilité des implants le permet.',
+     seq:[{d:'5 à 7 jours', n:7, t:'Scanner, chirurgie, provisoires fixes'},{gap:'≈ 4 mois chez vous'},{d:'10 à 15 jours', n:15, t:'Essayages, bridge définitif'},{gap:'plus tard'},{d:'3 à 5 jours', n:5, t:'Si besoin', opt:true}], days:'15 à 22', list:['Séjour 1 : scanner, chirurgie, dents provisoires fixes','Environ 4 mois d’ostéointégration chez vous','Séjour 2 : empreintes, essayages, bridge zircone sur titane','Séjour 3 de 3 à 5 jours seulement si des ajustements sont nécessaires']},
+    {id:'zygo', c:['#f7efdf','#d1b17a'], name:'Implants zygomatiques', sum:'Le nombre et la durée des séjours dépendent de votre os : le plan est établi après étude de votre scanner.',
+     seq:[{d:'À distance', t:'Étude du scanner'},{gap:'puis'},{d:'Plan sur mesure', t:'Chirurgie au bloc'}], list:['Envoyez votre scanner (cone beam) si vous en avez un','Avis du Dr Seddiki et plan de traitement','Anesthésie locale, MEOPA ou générale selon le cas']},
+    {id:'greffe', c:['#fcf9f2','#e6d6b5'], name:'Greffe osseuse', sum:'Lorsque le cas le permet, extraction, greffe, implant et dent provisoire se font en une seule séance.',
+     seq:[{d:'À distance', t:'Étude du scanner'},{gap:'puis'},{d:'Séance unique', t:'si le cas le permet'}], list:['Envoyez votre radio ou votre scanner','Le plan précise s’il faut un ou plusieurs séjours']},
+    {id:'gouttieres', c:['#f8f4ea','#ddc79d'], name:'Gouttières 3D', sum:'Une empreinte numérique à la clinique, puis un plan présenté en simulation avant de commencer.',
+     seq:[{d:'Séjour court', t:'Empreinte numérique'},{gap:'puis'},{d:'Selon le cas', t:'Suivi du traitement'}], list:['Empreinte sans pâte','Simulation du résultat avant de commencer','Modalités de suivi précisées avec le plan']}
+  ];
+  const picks = document.getElementById('picks'), plan = document.getElementById('plan');
+  picks.innerHTML = P.map(p => `<button type="button" data-id="${p.id}" style="--c1:${p.c[0]};--c3:${p.c[1]}" aria-pressed="false"><i></i>${p.name}</button>`).join('');
+  const show = id => {
+    const p = P.find(x => x.id === id);
+    picks.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
+    const max = Math.max(...p.seq.filter(x => x.n).map(x => x.n), 1);
+    const seq = p.seq.map(x => x.gap ? `<div class="gap"><span>${x.gap}</span></div>`
+      : `<div class="stay${x.opt ? ' opt' : ''}" style="flex:${x.n ? 1 + x.n / max * 2 : 1.4} 1 0"><b>${x.d}</b><small>${x.t}</small></div>`).join('');
+    const wa = 'https://wa.me/213558707179?text=' + encodeURIComponent(L.msg(p.name));
+    plan.innerHTML = `<h3>${p.name}</h3><p class="sum">${p.sum}${p.days ? ' ' + L.total(p.days) : ''}</p><div class="seq">${seq}</div><ol>${p.list.map(x => `<li>${x}</li>`).join('')}</ol><div class="cta"><a class="btn main" href="${wa}" target="_blank" rel="noopener">${L.ask}</a></div>`;
+  };
+  picks.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.id); });
+  show('allon6');
+  const fmt = tz => new Intl.DateTimeFormat(L.lc, {hour:'2-digit', minute:'2-digit', timeZone: tz}).format(new Date());
+  const tick = () => {
+    document.getElementById('tOran').textContent = fmt('Africa/Algiers');
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {weekday:'short', hour:'numeric', hourCycle:'h23', timeZone:'Africa/Algiers'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+    const isOpen = parts.weekday !== 'Fri' && +parts.hour >= 9 && +parts.hour < 21;
+    const st = document.getElementById('tState');
+    st.textContent = isOpen ? L.open : L.shut; st.className = isOpen ? 'open' : 'shut';
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    document.getElementById('tHere').textContent = fmt(undefined);
+    document.getElementById('tHereL').textContent = L.here + (tz && tz !== 'Africa/Algiers' ? ' (' + tz.split('/').pop().replace(/_/g, ' ') + ')' : '');
+  };
+  tick(); const clockTimer = setInterval(tick, 30000);
   f.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
@@ -436,7 +535,7 @@ footer a:hover{opacity:1;text-decoration:underline}
     ['nom','tel'].forEach(id => document.getElementById(id).toggleAttribute('aria-invalid', bad.includes(id)));
     if (bad.length) { err.hidden = false; document.getElementById(bad[0]).focus(); return; }
     err.hidden = true;
-    const text = ['Bonjour, je souhaite un devis.', `Nom : ${v('nom')}`, `Téléphone : ${v('tel')}`, `Demande : ${v('type')}`, v('msg') && `Message : ${v('msg')}`].filter(Boolean).join('\n');
+    const text = ['Bonjour, je souhaite un devis.', `Nom : ${v('nom')}`, `Téléphone : ${v('tel')}`, `Demande : ${v('type')}`, v('pays') && `Pays : ${v('pays')}`, v('dates') && `Séjour envisagé : ${v('dates')}`, v('msg') && `Message : ${v('msg')}`].filter(Boolean).join('\n');
     const url = 'https://wa.me/213558707179?text=' + encodeURIComponent(text);
     const link = document.getElementById('walink');
     link.href = url; link.hidden = false;
