@@ -372,7 +372,7 @@ footer a:hover{opacity:1;text-decoration:underline}
       </label>
       <label for="msg">Votre message<textarea id="msg" name="msg" placeholder="Décrivez votre situation : dents manquantes, appareil actuel, dates de séjour possibles…"></textarea></label>
       <p class="note" id="err" role="alert" hidden>Indiquez votre nom et votre numéro de téléphone.</p>
-      <div><button class="btn main" type="submit">Envoyer sur WhatsApp</button></div>
+      <div class="cta"><button class="btn main" type="submit">Envoyer sur WhatsApp</button><a class="btn ghost" id="walink" href="https://wa.me/213558707179" target="_blank" rel="noopener" hidden>Ouvrir WhatsApp</a></div>
     </form>
     <div class="info">
       <h2>Nous trouver</h2>
@@ -437,7 +437,10 @@ footer a:hover{opacity:1;text-decoration:underline}
     if (bad.length) { err.hidden = false; document.getElementById(bad[0]).focus(); return; }
     err.hidden = true;
     const text = ['Bonjour, je souhaite un devis.', `Nom : ${v('nom')}`, `Téléphone : ${v('tel')}`, `Demande : ${v('type')}`, v('msg') && `Message : ${v('msg')}`].filter(Boolean).join('\n');
-    window.open('https://wa.me/213558707179?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    const url = 'https://wa.me/213558707179?text=' + encodeURIComponent(text);
+    const link = document.getElementById('walink');
+    link.href = url; link.hidden = false;
+    try { window.open(url, '_blank', 'noopener'); } catch (_) {}
   });
 }
 </script>
