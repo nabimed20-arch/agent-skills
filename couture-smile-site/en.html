@@ -218,6 +218,82 @@ footer a:hover{opacity:1;text-decoration:underline}
 #err{color:var(--err)}
 @media(prefers-reduced-motion:reduce){.tab{transition:none}html{scroll-behavior:auto}}
 </style>
+<style id="palette">
+/* Palette A, Ivoire & Encre: ivory ground, near-black ink, gold hairlines (from the clinic logo) */
+/* Couture Smile palette A: Ivoire & Encre. Straight from the logo: ivory ground, near-black ink for nav, shelf and footer, gold only as hairline and small labels.
+   Paste as the last <style> in <head>. */
+:root{--bg:light-dark(#fdfbf6,#14120f);--ink:light-dark(#1c1915,#efe9dd);--soft:light-dark(#5d564c,#b3aa9a);--line:light-dark(#e4ddd0,#2f2a24);--card:light-dark(#f7f3ea,#1c1915);--sea2:light-dark(#f3eee3,#1b1814);--field:light-dark(#8d8577,#766d60);--err:light-dark(#b3261e,#ff8a7a);--gold:light-dark(#b08d43,#c9a65a);--role:light-dark(#7a5c1f,#d4b46e);--focus:light-dark(#8a6a24,#d4b46e);--btn:light-dark(#1c1915,#efe9dd);--btn-h:light-dark(#3d362d,#ffffff);--btn-fg:light-dark(#ffffff,#1c1915);--nav-bg:light-dark(#1c1915,#0d0c0a);--nav-fg:#f6f1e6;--nav-rule:#f6f1e62e;--nav-btn:#f6f1e6;--nav-btn-h:#ffffff;--nav-btn-fg:#1c1915;--hero-bg:light-dark(#ece6da,#1f1b17);--hero-fg:light-dark(#1c1915,#efe9dd);--hero-soft:light-dark(#575046,#b3aa9a);--hero-rule:light-dark(#1c19152e,#efe9dd2e);--shelf:light-dark(#1c1915,#0d0c0a);--jr-bg:light-dark(#ece6da,#1f1b17);--jr-fg:light-dark(#1c1915,#efe9dd);--jr-soft:light-dark(#575046,#b3aa9a);--jr-rule:light-dark(#1c191533,#efe9dd33);--jr-card:light-dark(#fdfbf6,#14120f);--jr-chip:light-dark(#1c1915,#efe9dd);--jr-chip-fg:light-dark(#fdfbf6,#14120f);--foot-bg:light-dark(#151310,#0b0a08);--foot-fg:#e9e2d4;--foot-soft:#b5ab9a;--foot-head:#cfae66;--foot-rule:#e9e2d422;--ok:light-dark(#2f8a55,#5ee08f);--shut:light-dark(#c0533f,#ffb4a3);--stem1:#c7c1b6;--stem2:#f2efe9;--stem3:#cfc9be;--stem-fg:#1c1915}
+:root{--sea:var(--hero-bg);--coral:var(--focus)}
+body{background:var(--bg);color:var(--ink)}
+.btn.main{background:var(--btn);color:var(--btn-fg)}
+.btn.main:hover{background:var(--btn-h)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.picks button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.nav .btn:focus-visible,.nav a:focus-visible,.hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold)}
+input,select,textarea{border-color:var(--field)}
+.skip:focus{background:var(--bg);color:var(--ink)}
+/* nav */
+.nav{background:var(--nav-bg);color:var(--nav-fg);border-bottom:1px solid var(--nav-rule)}
+.nav .btn.main{background:var(--nav-btn);color:var(--nav-btn-fg)}
+.nav .btn.main:hover{background:var(--nav-btn-h)}
+.brand img{background:#f5efe2;box-shadow:0 0 0 1px var(--gold)}
+.links a{opacity:1}
+.menu summary{border-color:var(--nav-rule);border-width:1.5px;box-shadow:inset 0 0 0 1px var(--nav-rule)}
+.menu div{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.menu a:hover{background:var(--sea2)}
+.lang{border-color:var(--nav-rule);box-shadow:inset 0 0 0 1px var(--nav-rule)}
+.lang a{opacity:1}
+.lang a[aria-current]{background:var(--nav-fg);color:var(--nav-bg)}
+/* hero */
+.hero{background:var(--hero-bg);color:var(--hero-fg)}
+.lead{opacity:1;color:var(--hero-fg)}
+.facts{border-top-color:var(--hero-rule)}
+.facts div{border-bottom-color:var(--hero-rule)}
+.facts dt{opacity:1;color:var(--hero-soft)}
+.shelf{background:var(--shelf);box-shadow:inset 0 2px 0 var(--gold)}
+.tab .stem{background:linear-gradient(90deg,var(--stem1),var(--stem2) 45%,var(--stem3))}
+.tab .stem b{color:var(--stem-fg)}
+@media(max-width:900px){.guide{background:linear-gradient(var(--gold),var(--gold)) bottom 22px left 0/100% 2px no-repeat,linear-gradient(var(--shelf),var(--shelf)) bottom/100% 22px no-repeat}}
+/* treatments / atelier / doctors */
+.rows{border-top-color:var(--ink)}
+.atelier{background:var(--sea2)}
+.kit div{border-top-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+.doc img{background:var(--sea2)}
+.doc .role,:root[data-theme=dark] .doc .role{color:var(--role)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .doc .role{color:var(--role)}}
+.map,.team-photo{background:var(--sea2)}
+/* journey */
+.journey{background:var(--jr-bg);color:var(--jr-fg)}
+.journey .head p{color:var(--jr-soft)}
+.clock{border-top-color:var(--jr-rule);border-bottom-color:var(--jr-rule)}
+.clock span{opacity:1;color:var(--jr-soft)}
+.clock .open::before{background:var(--ok)}
+.clock .shut::before{background:var(--shut)}
+.picks button{border-color:var(--jr-rule);color:var(--jr-fg);background:transparent}
+.picks button:hover{border-color:var(--jr-fg)}
+.picks button[aria-pressed=true]{background:var(--jr-chip);color:var(--jr-chip-fg);border-color:var(--jr-chip)}
+.plan{background:var(--jr-card);border-color:var(--jr-rule)}
+.plan .sum{opacity:1;color:var(--jr-soft)}
+.seq .stay{background:var(--jr-chip);color:var(--jr-chip-fg)}
+.seq .stay.opt{background:transparent;color:var(--jr-fg);border-color:var(--jr-soft)}
+.seq .gap{opacity:1;color:var(--jr-soft);background-image:repeating-linear-gradient(90deg,var(--jr-soft) 0 6px,transparent 6px 12px)}
+.seq .gap span{background:var(--jr-card)}
+.prep{border-top-color:var(--jr-rule)}
+.prep p{opacity:1;color:var(--jr-soft)}
+.journey .fine{opacity:1;color:var(--jr-soft)}
+.stop::before{background:var(--jr-rule)}
+.stop:first-child::before{background:var(--gold)}
+.stop .dot{background:var(--jr-fg);border-color:var(--jr-bg)}
+@media(max-width:860px){.clock div:last-child{border-top-color:var(--jr-rule)}}
+@media(max-width:560px){.seq .gap{background-image:repeating-linear-gradient(180deg,var(--jr-soft) 0 6px,transparent 6px 12px)}}
+/* faq */
+.faq summary::after{color:var(--role)}
+/* footer */
+footer{background:var(--foot-bg);color:var(--foot-fg);border-top:2px solid var(--gold)}
+footer h3{color:var(--foot-head)}
+footer a{opacity:1;color:var(--foot-fg)}
+footer .brand[style]{color:var(--foot-head)!important}
+.legal{opacity:1;color:var(--foot-soft);border-top-color:var(--foot-rule)}
+</style>
 </head>
 <body>
 
