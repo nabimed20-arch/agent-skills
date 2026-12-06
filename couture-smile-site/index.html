@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Couture Smile Oran</title>
+<meta name="description" content="Clinique dentaire Couture Smile à Oran : implants, All-on-6, implants zygomatiques, greffes osseuses, facettes Emax. Dr Nabi et Dr Seddiki. Laboratoire CFAO intégré.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm and exact: a medical atelier, not a promo flyer
+   IDEA the porcelain shade guide on the ceramist's bench: every tab is one treatment
+   PICTURE a full-width row of drawn ceramic shade tabs that opens the treatments
+   COLOUR pure white, Oran sea blue #0a3d91 in large fields, porcelain ivories, coral #ff5b3a for the one action
+   TYPE DM Serif Display + Manrope
+   LAYOUT laptop: blue band, title left and practical facts right, the tab row across the full width beneath; phone: title, tabs in a scrolling row, facts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#0f1a2b,#eef2f8);--soft:light-dark(#4a5568,#a9b4c6);--sea:#0a3d91;--sea2:light-dark(#e8eef9,#142443);--line:light-dark(#dfe4ec,#24314a);--coral:#ff5b3a;--card:light-dark(#f6f8fb,#111b2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px}
+p{margin:0 0 12px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--coral);color:#fff}
+.btn.main:hover{background:#e84726}
+.btn.ghost{border:1.5px solid currentColor;background:transparent;color:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--sea);color:#fff;border-bottom:1px solid #ffffff22}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px;padding-inline:max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:17px}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#fff}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
+.links a{text-decoration:none;opacity:.88}
+.links a:hover{opacity:1;text-decoration:underline}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+/* hero */
+.hero{background:var(--sea);color:#fff;padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end}
+.hero h1{font-size:clamp(42px,6.4vw,80px);max-width:12ch}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:52ch;opacity:.92;margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:0;border-top:1px solid #ffffff40}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff40}
+.facts dt{opacity:.75}
+.facts dd{margin:0;font-weight:700;text-align:right}
+/* shade guide */
+.guide{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);align-items:end}
+.tab{position:relative;display:block;text-decoration:none;color:#3b2f22;padding-top:54px;transition:transform .35s ease}
+.tab:hover,.tab:focus-visible{transform:translateY(-14px)}
+.tab .stem{position:absolute;top:0;left:50%;width:30%;height:62px;transform:translateX(-50%);border-radius:8px 8px 0 0;background:linear-gradient(90deg,#8d99ab,#e6ebf2 45%,#9aa6b8);box-shadow:inset 0 -6px 0 #0000001a}
+.tab .stem b{position:absolute;inset:10px 0 auto;text-align:center;font:800 12px/1 Manrope,sans-serif;color:#1d2a3d}
+.tab .tooth{position:relative;height:clamp(150px,19vw,230px);border-radius:14px 14px 48% 48%/14px 14px 34% 34%;background:linear-gradient(180deg,var(--c1) 0%,var(--c2) 70%,var(--c3) 100%);box-shadow:inset -10px 0 18px #00000014,inset 8px 0 14px #ffffffa0;padding:18px 14px;display:flex;flex-direction:column;justify-content:flex-end}
+.tab .tooth::after{content:"";position:absolute;left:14%;top:10%;width:14%;height:46%;border-radius:40px;background:#ffffff8c}
+.tab strong{position:relative;z-index:1;font:400 clamp(17px,1.9vw,24px)/1.05 "DM Serif Display",serif;color:#2c2418}
+.tab small{position:relative;z-index:1;font-size:13px;margin-top:6px;color:#5a4a36}
+.shelf{height:22px;background:#082f70;margin-inline:calc(-1 * max(5vw,16px))}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr);gap:28px}.guide{grid-template-columns:repeat(6,150px);overflow-x:auto;padding-bottom:4px;margin-inline:calc(-1 * max(5vw,16px));padding-inline:max(5vw,16px);scroll-snap-type:x mandatory}.tab{scroll-snap-align:start}.tab:hover{transform:none}}
+/* treatments */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
+.head p{color:var(--soft);font-size:17px;margin:0}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:70px minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,.9fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.chip{width:48px;height:64px;border-radius:8px 8px 45% 45%/8px 8px 30% 30%;background:linear-gradient(180deg,var(--c1),var(--c3));box-shadow:inset -5px 0 8px #00000014}
+.row p{color:var(--soft)}
+.row ul{margin:0;padding:0;list-style:none;font-size:15px}
+.row li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.row li:last-child{border:0}
+.row .who{font-size:14px;color:var(--soft)}
+.row .who b{display:block;color:var(--ink);font-size:16px}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr);gap:14px}.row{grid-template-columns:56px minmax(0,1fr);gap:16px}.row>div:nth-child(n+3){grid-column:2}}
+/* atelier band */
+.atelier{background:var(--sea2)}
+.atelier .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.team-photo{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--line)}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:24px}
+.kit div{padding:14px 0;border-top:1px solid color-mix(in srgb,var(--sea) 25%,transparent)}
+.kit b{display:block}
+.kit span{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.atelier .grid{grid-template-columns:minmax(0,1fr);gap:28px}}
+/* doctors */
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.doc{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;align-items:start}
+.doc img{border-radius:14px 14px 50% 50%/14px 14px 22% 22%;aspect-ratio:3/4;object-fit:cover;width:100%;background:var(--sea2)}
+.doc .role{color:var(--sea);font-weight:700;margin:8px 0 12px}
+:root[data-theme=dark] .doc .role{color:#8fb4ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .doc .role{color:#8fb4ff}}
+.doc ul{padding-left:18px;margin:0;color:var(--soft);font-size:15px}
+.lab{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft)}
+@media(max-width:960px){.docs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.doc{grid-template-columns:minmax(0,1fr)}.doc img{max-width:220px}}
+/* journey */
+.journey{background:var(--sea);color:#fff}
+.journey .head p{color:#ffffffcc}
+.line{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.stop{padding:0 24px 0 0;position:relative}
+.stop::before{content:"";display:block;height:6px;background:#ffffff55;margin-bottom:22px}
+.stop:first-child::before{background:var(--coral)}
+.stop .dot{position:absolute;top:-7px;left:0;width:20px;height:20px;border-radius:50%;background:#fff;border:5px solid var(--sea)}
+.stop .when{font:400 30px/1 "DM Serif Display",serif;white-space:nowrap}
+.stop h3{font:700 17px/1.3 Manrope,sans-serif;margin:10px 0 8px}
+.stop p{opacity:.85;font-size:15px}
+@media(max-width:860px){.line{grid-template-columns:minmax(0,1fr)}.stop{padding:0 0 26px 30px}.stop::before{position:absolute;left:7px;top:0;bottom:0;width:6px;height:auto;margin:0}.stop .dot{top:0;left:0}}
+/* contact */
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Manrope,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.note{font-size:14px;color:var(--soft);margin:0}
+.info dl{margin:24px 0}
+.info dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.info dt{color:var(--soft)}
+.info dd{margin:0;font-weight:600}
+.map{border:0;width:100%;height:260px;border-radius:16px;background:var(--sea2)}
+@media(max-width:860px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}.info dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--coral)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft);margin:12px 0 0;max-width:70ch}
+.faq .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+@media(max-width:860px){.faq .grid{grid-template-columns:minmax(0,1fr);gap:16px}}
+footer{background:#061f4d;color:#d9e3f5;font-size:15px}
+footer .grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer h3{font:700 15px Manrope,sans-serif;color:#fff;margin-bottom:10px}
+footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}
+footer a:hover{opacity:1;text-decoration:underline}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid #ffffff22;font-size:13px;opacity:.7}
+@media(max-width:860px){footer .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0003}
+@media(prefers-reduced-motion:reduce){.tab{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="https://drnabi-couturesmile.com/assets/images/logo.jpg" alt="" width="40" height="40">Couture Smile</a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="#soins">Traitements</a>
+      <a href="#atelier">Laboratoire</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#diaspora">Patients de l'étranger</a>
+      <a href="#faq">Questions</a>
+      <a href="arabe.html" lang="ar">العربية</a>
+    </nav>
+    <a class="btn main" href="#devis">Demander un devis</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Des dents dessinées, taillées et posées sur place.</h1>
+        <p class="lead">Clinique dentaire à Oran depuis 2008. Implants, réhabilitations complètes et facettes céramiques, avec notre propre scanner 3D et notre laboratoire de prothèse au même étage.</p>
+        <div class="cta">
+          <a class="btn main" href="#devis">Envoyer mon cas</a>
+          <a class="btn ghost" href="tel:+213558707179">+213 558 70 71 79</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Adresse</dt><dd>24 rue Colonel Abdelkader Chabou, Oran</dd></div>
+        <div><dt>Horaires</dt><dd>Samedi – jeudi, 9 h – 21 h</dd></div>
+        <div><dt>Vendredi</dt><dd>Fermé</dd></div>
+        <div><dt>Langues</dt><dd>Français, arabe</dd></div>
+      </dl>
+    </div>
+
+    <nav class="guide" aria-label="Nos traitements">
+      <a class="tab" href="#implant" style="--c1:#fbf7ee;--c2:#f1e6cf;--c3:#e2cfa9"><span class="stem"><b>A1</b></span><span class="tooth"><strong>Implant unitaire</strong><small>Sans incision</small></span></a>
+      <a class="tab" href="#allon6" style="--c1:#f9f2e3;--c2:#ecdcbb;--c3:#d9bf8e"><span class="stem"><b>A2</b></span><span class="tooth"><strong>All-on-6</strong><small>Arcade complète fixe</small></span></a>
+      <a class="tab" href="#zygo" style="--c1:#f7efdf;--c2:#e8d5ae;--c3:#d1b17a"><span class="stem"><b>A3</b></span><span class="tooth"><strong>Implants zygomatiques</strong><small>Sans greffe</small></span></a>
+      <a class="tab" href="#greffe" style="--c1:#fcf9f2;--c2:#f2ead8;--c3:#e6d6b5"><span class="stem"><b>B1</b></span><span class="tooth"><strong>Greffe osseuse</strong><small>Sinus lift, ROG</small></span></a>
+      <a class="tab" href="#facettes" style="--c1:#ffffff;--c2:#f6f3ec;--c3:#ebe3d2"><span class="stem"><b>BL1</b></span><span class="tooth"><strong>Facettes Emax</strong><small>Hollywood smile</small></span></a>
+      <a class="tab" href="#gouttieres" style="--c1:#f8f4ea;--c2:#ede2c9;--c3:#ddc79d"><span class="stem"><b>B2</b></span><span class="tooth"><strong>Gouttières 3D</strong><small>Orthodontie invisible</small></span></a>
+    </nav>
+  </div>
+  <div class="shelf" aria-hidden="true"></div>
+</section>
+
+<section class="band" id="soins">
+  <div class="wrap">
+    <div class="head">
+      <h2>Six traitements, un seul plateau technique</h2>
+      <p>Le scanner, le chirurgien et le prothésiste travaillent sur le même dossier numérique. Vous ne passez pas d'un cabinet à un laboratoire extérieur, et les délais restent courts.</p>
+    </div>
+    <div class="rows">
+      <article class="row" id="implant">
+        <div><span class="chip" style="--c1:#fbf7ee;--c3:#e2cfa9"></span></div>
+        <div><h3>Implant unitaire</h3></div>
+        <div><p>Remplacer une dent sans toucher les dents voisines. L'implant est posé sans incision ni points de suture, guidé par un guide imprimé en 3D ou par navigation Navident. La pose dure 10 à 15 minutes ; la couronne en zircone est fabriquée dans notre laboratoire après environ deux mois de cicatrisation.</p></div>
+        <div class="who"><ul><li>Implants MegaGen</li><li>Couronne zircone vissée</li><li>Passeport implantaire remis</li></ul></div>
+      </article>
+      <article class="row" id="allon6">
+        <div><span class="chip" style="--c1:#f9f2e3;--c3:#d9bf8e"></span></div>
+        <div><h3>All-on-6</h3></div>
+        <div><p>Une arcade complète de dents fixes sur six implants. Les dents provisoires fixes peuvent être posées en 24 à 48 heures quand l'os le permet. Le bridge définitif en zircone est collé sur une barre en titane usinée, puis essayé jusqu'à six fois avant la pose.</p></div>
+        <div class="who"><ul><li>Scanner Medit i900</li><li>Photogrammétrie</li><li>2 à 3 séjours</li></ul></div>
+      </article>
+      <article class="row" id="zygo">
+        <div><span class="chip" style="--c1:#f7efdf;--c3:#d1b17a"></span></div>
+        <div><h3>Implants zygomatiques et basaux</h3></div>
+        <div><p>Pour les patients à qui l'on a dit qu'il n'y avait plus assez d'os. Implants zygomatiques, ptérygoïdiens ou sous-périostés sur mesure, posés sous MEOPA, anesthésie locale ou générale au bloc opératoire, avec médecin réanimateur.</p></div>
+        <div class="who"><b>Dr Seddiki</b>Protocole anti-œdème et trousse post-opératoire fournis sur place</div>
+      </article>
+      <article class="row" id="greffe">
+        <div><span class="chip" style="--c1:#fcf9f2;--c3:#e6d6b5"></span></div>
+        <div><h3>Greffe osseuse et sinus lift</h3></div>
+        <div><p>Régénération osseuse guidée et comblement de sinus. Dans la plupart des cas, l'extraction, la greffe, l'implant et la dent provisoire se font en une seule séance, au lieu de plusieurs mois d'attente entre chaque étape.</p></div>
+        <div class="who"><b>Dr Seddiki</b>PRF et substituts osseux</div>
+      </article>
+      <article class="row" id="facettes">
+        <div><span class="chip" style="--c1:#ffffff;--c3:#ebe3d2"></span></div>
+        <div><h3>Facettes et Hollywood smile</h3></div>
+        <div><p>Facettes Emax d'environ 0,2 mm, collées sans meulage de l'émail quand le cas le permet (no-prep), ou couronnes zircone. Le sourire est d'abord simulé en Digital Smile Design, puis maquillé en bouche par notre chef prothésiste. Comptez environ 10 jours sur place.</p></div>
+        <div class="who"><b>Dr Nabi</b>Céramiques Ivoclar et Amann Girrbach</div>
+      </article>
+      <article class="row" id="gouttieres">
+        <div><span class="chip" style="--c1:#f8f4ea;--c3:#ddc79d"></span></div>
+        <div><h3>Gouttières 3D</h3></div>
+        <div><p>Alignement des dents par gouttières transparentes, planifié à partir d'une empreinte numérique, sans bagues ni fils. Le traitement est présenté en simulation avant de commencer.</p></div>
+        <div class="who"><ul><li>Empreinte sans pâte</li><li>Suivi à distance possible</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band atelier" id="atelier">
+  <div class="wrap grid">
+    <img class="team-photo" src="https://drnabi-couturesmile.com/assets/images/%C3%A9quipe.jpg" alt="L'équipe de la clinique Couture Smile" loading="lazy">
+    <div>
+      <h2>Le laboratoire est dans la clinique</h2>
+      <p style="margin-top:18px;color:var(--soft)">Vos dents sont conçues sur Exocad, usinées et cuites ici, puis retouchées au fauteuil. Quand une teinte ou une forme ne convient pas, on la corrige le jour même.</p>
+      <div class="kit">
+        <div><b>Cone Beam 3D</b><span>Imagerie osseuse sur place</span></div>
+        <div><b>Navident</b><span>Chirurgie implantaire guidée</span></div>
+        <div><b>Medit i900</b><span>Empreinte numérique</span></div>
+        <div><b>Usinage 5 axes</b><span>Zircone, titane, céramique</span></div>
+        <div><b>Impression 3D</b><span>Guides et provisoires</span></div>
+        <div><b>Microscope</b><span>Soins de précision</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="equipe">
+  <div class="wrap">
+    <div class="head">
+      <h2>Deux praticiens, deux spécialités</h2>
+      <p>L'esthétique et la prothèse d'un côté, la chirurgie implantaire avancée de l'autre. Les cas complexes sont planifiés à deux.</p>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <img src="https://drnabi-couturesmile.com/assets/images/dr-nabi.jpg" alt="Dr Nabi" loading="lazy">
+        <div>
+          <h3>Dr Nabi</h3>
+          <p class="role">Esthétique, laser et prothèse numérique · Fondateur</p>
+          <ul>
+            <li>DU d'esthétique dentaire, Université Nice Sophia Antipolis</li>
+            <li>DU de laser et médecine dentaire, Université de Bordeaux</li>
+            <li>CFAO et Digital Smile Design</li>
+            <li>Conçoit lui-même les facettes Emax et bridges zircone</li>
+          </ul>
+        </div>
+      </article>
+      <article class="doc">
+        <img src="https://drnabi-couturesmile.com/assets/images/dr-seddiki.jpg" alt="Dr Seddiki" loading="lazy">
+        <div>
+          <h3>Dr Seddiki</h3>
+          <p class="role">Implantologie avancée</p>
+          <ul>
+            <li>Ancien maître assistant au CHU d'Oran</li>
+            <li>Key Opinion Leader pour Medit International</li>
+            <li>Greffes, sinus lift, implants basaux et zygomatiques</li>
+            <li>Conférencier</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="lab">Au laboratoire : Fayçal, chef prothésiste, avec Narimane et Zebouj.</p>
+  </div>
+</section>
+
+<section class="band journey" id="diaspora">
+  <div class="wrap">
+    <div class="head">
+      <h2>Vous habitez en France, en Belgique ou en Espagne ?</h2>
+      <p>Beaucoup de nos patients viennent de l'étranger. Voici comment se déroule une réhabilitation complète, du premier message à la pose définitive.</p>
+    </div>
+    <div class="line">
+      <div class="stop"><span class="dot"></span><div class="when">Avant</div><h3>Étude à distance</h3><p>Envoyez photos et radios par WhatsApp. Vous recevez un avis et un devis estimatif, confirmé après le scanner 3D.</p></div>
+      <div class="stop"><span class="dot"></span><div class="when">5 à 7 jours</div><h3>Premier séjour</h3><p>Scanner, chirurgie et pose des dents provisoires fixes.</p></div>
+      <div class="stop"><span class="dot"></span><div class="when">10 à 15 jours</div><h3>Deuxième séjour, 4 mois après</h3><p>Empreintes, essayages et pose du bridge définitif.</p></div>
+      <div class="stop"><span class="dot"></span><div class="when">3 à 5 jours</div><h3>Ajustements si besoin</h3><p>Puis suivi par WhatsApp depuis chez vous.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="devis">
+  <div class="wrap grid">
+    <form id="f" novalidate>
+      <h2 style="font-size:clamp(30px,3.6vw,40px)">Demande de devis</h2>
+      <p class="note">Le formulaire ouvre WhatsApp avec votre message déjà rédigé. Vous pourrez y joindre vos photos et radios.</p>
+      <div class="pair">
+        <label for="nom">Nom et prénom<input id="nom" name="nom" autocomplete="name" required></label>
+        <label for="tel">Téléphone (WhatsApp)<input id="tel" name="tel" type="tel" autocomplete="tel" required placeholder="+213 …"></label>
+      </div>
+      <label for="type">Votre demande
+        <select id="type" name="type">
+          <option>Hollywood smile / facettes</option>
+          <option>Implants complets (All-on-6 / zygomatiques)</option>
+          <option>Implant pour une ou plusieurs dents</option>
+          <option>Greffe osseuse / avis chirurgical</option>
+          <option>Téléconsultation (hors wilaya / étranger)</option>
+          <option>Orthodontie invisible 3D</option>
+          <option>Autre demande</option>
+        </select>
+      </label>
+      <label for="msg">Votre message<textarea id="msg" name="msg" placeholder="Décrivez votre situation : dents manquantes, appareil actuel, dates de séjour possibles…"></textarea></label>
+      <p class="note" id="err" role="alert" style="color:var(--coral)" hidden>Indiquez votre nom et votre numéro de téléphone.</p>
+      <div><button class="btn main" type="submit">Envoyer sur WhatsApp</button></div>
+    </form>
+    <div class="info">
+      <h2>Nous trouver</h2>
+      <dl>
+        <div><dt>Adresse</dt><dd>24 rue Colonel Abdelkader Chabou, Oran. Près du rond-point de la Wilaya et du Front de Mer.</dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+213558707179">+213 558 70 71 79</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contact@drnabi-couturesmile.com">contact@drnabi-couturesmile.com</a></dd></div>
+        <div><dt>Horaires</dt><dd>Samedi – jeudi, 9 h – 21 h. Fermé le vendredi.</dd></div>
+      </dl>
+      <iframe class="map" title="Plan d'accès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=24+Rue+Colonel+Abdelkader+Chabou,+Oran,+Alg%C3%A9rie&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq" style="padding-top:0">
+  <div class="wrap grid">
+    <h2>Questions fréquentes</h2>
+    <div>
+      <details><summary>Puis-je avoir un devis sans venir à Oran ?</summary><p>Oui. Envoyez vos photos et votre radio panoramique par WhatsApp. Nous vous répondons avec un devis estimatif ; le devis définitif est établi après l'examen et le scanner 3D à la clinique.</p></details>
+      <details><summary>On m'a dit que je n'avais pas assez d'os pour des implants.</summary><p>C'est la situation que traite le Dr Seddiki avec les greffes, le sinus lift et les implants zygomatiques ou basaux. Envoyez votre scanner ou votre radio pour un avis.</p></details>
+      <details><summary>Les dents fixes sont-elles posées le jour même ?</summary><p>Des dents provisoires fixes peuvent être posées en 24 à 48 heures, seulement si la stabilité des implants le permet. Sinon, nous vous l'expliquons avant la chirurgie.</p></details>
+      <details><summary>Je suis diabétique ou hypertendu. Puis-je être traité ?</summary><p>Oui, avec l'accord de votre médecin traitant. Signalez-le dès votre première demande.</p></details>
+      <details><summary>Combien de temps durent les facettes ?</summary><p>Avec une bonne hygiène et un contrôle régulier, des facettes en céramique durent en général 15 à 20 ans.</p></details>
+      <details><summary>Comment se passe le suivi une fois rentré chez moi ?</summary><p>Par WhatsApp, avec photos si besoin. Chaque patient implanté reçoit un passeport implantaire qui détaille le matériel posé.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="brand" href="#top" style="color:#fff"><img src="https://drnabi-couturesmile.com/assets/images/logo.jpg" alt="" width="40" height="40">Couture Smile</a>
+        <p style="margin-top:14px">Clinique dentaire du Dr Nabi et du Dr Seddiki. Chirurgie dentaire et implantologie, Oran, depuis 2008.</p>
+      </div>
+      <div><h3>Traitements</h3><a href="#implant">Implant unitaire</a><a href="#allon6">All-on-6</a><a href="#zygo">Implants zygomatiques</a><a href="#greffe">Greffe osseuse</a><a href="#facettes">Facettes</a><a href="#gouttieres">Gouttières 3D</a></div>
+      <div><h3>Contact</h3><a href="tel:+213558707179">+213 558 70 71 79</a><a href="https://wa.me/213558707179">WhatsApp</a><a href="https://m.me/DrNabiCoutureSmile">Messenger</a><a href="mailto:contact@drnabi-couturesmile.com">E-mail</a></div>
+      <div><h3>Suivez-nous</h3><a href="https://www.instagram.com/drnabi.couturesmile">Instagram</a><a href="https://www.facebook.com/drnabi.couturesmile">Facebook</a><a href="https://www.youtube.com/@drnabi.couturesmile">YouTube</a><a href="https://www.tiktok.com/@docteur.nabi">TikTok</a></div>
+    </div>
+    <p class="legal">© <span id="yr">2026</span> Couture Smile, Oran. Les informations de ce site ne remplacent pas une consultation.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/213558707179" aria-label="Écrire sur WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+  const f = document.getElementById('f');
+  const err = document.getElementById('err');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    if (!v('nom') || !v('tel')) { err.hidden = false; return; }
+    err.hidden = true;
+    const text = `Bonjour, je souhaite un devis.\nNom : ${v('nom')}\nTéléphone : ${v('tel')}\nDemande : ${v('type')}\n${v('msg') ? 'Message : ' + v('msg') : ''}`;
+    window.open('https://wa.me/213558707179?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+}
+</script>
+</body>
+</html>
