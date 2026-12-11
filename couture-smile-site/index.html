@@ -248,6 +248,8 @@ footer a:hover{opacity:1;text-decoration:underline}
 .trust ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .trust li{display:flex;align-items:center;gap:14px;background:var(--jr-card,#fff);border-radius:14px;padding:14px 18px;font-weight:700}
 .trust li svg{flex:none;height:28px;width:auto;border-radius:4px}
+.trust li .tv{display:block;margin-top:2px;font-weight:400;font-size:14px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.trust li .tv:hover{text-decoration-thickness:2px}
 .trust li span{display:block;font-weight:400;font-size:13px;color:var(--jr-soft,inherit)}
 @media(max-width:860px){.trust{grid-template-columns:minmax(0,1fr);gap:20px}}
 .chans{border-top:2px solid var(--ink)}
@@ -602,7 +604,7 @@ footer .brand[style]{color:var(--foot-head)!important}
   <div class="wrap">
     <div class="trust">
       <div><small>Ils nous font confiance · Tourisme médical</small><p class="big">Ils traversent la Méditerranée pour notre expertise.</p></div>
-      <ul><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#d52b1e"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg><div>Patiente venue de Suisse</div></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><rect width="16" height="32" fill="#002395"/><rect x="16" width="16" height="32" fill="#fff"/><rect x="32" width="16" height="32" fill="#ed2939"/><rect width="48" height="32" fill="none" stroke="#0002"/></svg><div>Patient venu de France</div></li></ul>
+      <ul><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#d52b1e"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg><div>Patiente venue de Suisse<a class="tv" href="https://www.facebook.com/reel/1111425994356387/" target="_blank" rel="noopener" data-reel="https://www.facebook.com/reel/1111425994356387/">Voir son témoignage vidéo</a></div></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><rect width="16" height="32" fill="#002395"/><rect x="16" width="16" height="32" fill="#fff"/><rect x="32" width="16" height="32" fill="#ed2939"/><rect width="48" height="32" fill="none" stroke="#0002"/></svg><div>Patient venu de France<a class="tv" href="https://www.facebook.com/reel/912149960990531/" target="_blank" rel="noopener" data-reel="https://www.facebook.com/reel/912149960990531/">Voir son témoignage vidéo</a></div></li></ul>
     </div>
     <div class="head">
       <h2>Où que vous viviez, votre traitement se prépare à distance</h2>
@@ -794,6 +796,14 @@ footer .brand[style]{color:var(--foot-head)!important}
     reel.dataset.src = b.dataset.src; document.getElementById('reelo').href = b.dataset.src; document.getElementById('reelt').innerHTML = b.querySelector('b').innerHTML;
     const old = reel.querySelector('iframe'); if (old) { old.remove(); reel.click(); }
   });
+  document.querySelectorAll('a[data-reel]').forEach(a => a.addEventListener('click', e => {
+    if (!reel || reel.tagName !== 'BUTTON' || !reelN) return;
+    const b = [...reelN.querySelectorAll('button')].find(x => x.dataset.src === a.dataset.reel);
+    if (!b) return;
+    e.preventDefault(); b.click();
+    if (!reel.querySelector('iframe')) reel.click();
+    reel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  }));
   f.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();

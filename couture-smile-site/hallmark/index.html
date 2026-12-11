@@ -269,7 +269,7 @@
   <div class="container">
     <div class="trust">
       <div><h2>Ils nous font confiance</h2><p class="big">Ils traversent la Méditerranée pour notre expertise.</p></div>
-      <ul><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="flag-red" width="32" height="32"/><path class="flag-white" d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg><div>Patiente venue de Suisse</div></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><rect class="flag-blue" width="16" height="32"/><rect class="flag-white" x="16" width="16" height="32"/><rect class="flag-red" x="32" width="16" height="32"/></svg><div>Patient venu de France</div></li></ul>
+      <ul><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="flag-red" width="32" height="32"/><path class="flag-white" d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg><div>Patiente venue de Suisse<a class="tv" href="https://www.facebook.com/reel/1111425994356387/" target="_blank" rel="noopener" data-reel="https://www.facebook.com/reel/1111425994356387/">Voir son témoignage vidéo</a></div></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><rect class="flag-blue" width="16" height="32"/><rect class="flag-white" x="16" width="16" height="32"/><rect class="flag-red" x="32" width="16" height="32"/></svg><div>Patient venu de France<a class="tv" href="https://www.facebook.com/reel/912149960990531/" target="_blank" rel="noopener" data-reel="https://www.facebook.com/reel/912149960990531/">Voir son témoignage vidéo</a></div></li></ul>
     </div>
   </div>
   <div class="paper band">
@@ -470,6 +470,14 @@
     reel.dataset.src = b.dataset.src; document.getElementById('reelo').href = b.dataset.src; document.getElementById('reelt').innerHTML = b.querySelector('b').innerHTML;
     const old = reel.querySelector('iframe'); if (old) { old.remove(); reel.click(); }
   });
+  document.querySelectorAll('a[data-reel]').forEach(a => a.addEventListener('click', e => {
+    if (!reel || reel.tagName !== 'BUTTON' || !reelN) return;
+    const b = [...reelN.querySelectorAll('button')].find(x => x.dataset.src === a.dataset.reel);
+    if (!b) return;
+    e.preventDefault(); b.click();
+    if (!reel.querySelector('iframe')) reel.click();
+    reel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  }));
   f.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();

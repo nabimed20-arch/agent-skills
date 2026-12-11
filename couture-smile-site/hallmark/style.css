@@ -223,6 +223,9 @@ main, footer, .nav { position: relative; z-index: var(--z-base); }
 .trust ul { margin: 0; padding: 0; list-style: none; border-top: var(--rule-head) solid var(--color-ink); }
 .trust li { display: flex; align-items: center; gap: var(--space-md); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink); }
 .trust svg { width: 32px; height: auto; flex: none; box-shadow: 0 0 0 1px var(--color-rule); }
+.trust li .tv { display: block; margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.22em; }
+.trust li .tv:hover { text-decoration-color: var(--color-ink); }
+.trust li .tv:active { color: var(--color-ink-2); }
 .flag-red { fill: var(--flag-red); } .flag-blue { fill: var(--flag-blue); } .flag-white { fill: var(--flag-white); }
 .clock { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); border-top: var(--rule-head) solid var(--color-ink); padding-top: var(--space-md); margin-bottom: var(--space-3xl); }
 .clock div { display: grid; gap: var(--space-xs); }
