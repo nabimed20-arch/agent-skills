@@ -132,6 +132,15 @@ main, footer, .nav { position: relative; z-index: var(--z-base); }
 .row .code i { display: block; width: 12px; height: 40px; background: linear-gradient(to top, var(--s), var(--color-card)); clip-path: polygon(0 0, 100% 0, 100% 80%, 50% 100%, 0 80%); box-shadow: inset 0 0 0 1px var(--color-card-edge); }
 .row h3 { font-size: var(--text-title); }
 .row p { color: var(--color-ink-2); }
+.row .tsum { color: var(--color-ink); font-size: var(--text-lg); line-height: 1.45; }
+.row details.more summary { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; cursor: pointer; list-style: none; font-size: var(--text-sm); color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.22em; }
+.row details.more summary::-webkit-details-marker { display: none; }
+.row details.more summary::after { content: "+"; color: var(--color-muted); text-decoration: none; }
+.row details.more[open] summary::after { content: "\2212"; }
+.row details.more summary:hover { text-decoration-color: var(--color-ink); }
+.row details.more summary:active { color: var(--color-ink-2); }
+.row details.more summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.row details.more p { margin-top: var(--space-2xs); }
 .row .who { font-size: var(--text-sm); color: var(--color-muted); display: grid; gap: var(--space-2xs); align-content: start; }
 .row .who b { display: block; color: var(--color-ink); font-family: var(--font-display); font-size: var(--text-md); }
 .row .who ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-xs); }

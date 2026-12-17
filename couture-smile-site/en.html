@@ -148,6 +148,13 @@ section[id]{scroll-margin-top:68px}
 .row ul{margin:0;padding:0;list-style:none;font-size:15px}
 .row li{padding:6px 0;border-bottom:1px dashed var(--line)}
 .row li:last-child{border:0}
+.row .tsum{color:var(--ink);font-size:17px;margin:0}
+.row details.more summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.row details.more summary::-webkit-details-marker{display:none}
+.row details.more summary::after{content:"+";text-decoration:none;font-weight:400}
+.row details.more[open] summary::after{content:"\2212"}
+.row details.more summary:hover{text-decoration-thickness:2px}
+.row details.more p{margin:4px 0 0}
 .row .who{font-size:14px;color:var(--soft)}
 .row .who b{display:block;color:var(--ink);font-size:16px}
 @media(max-width:860px){.head{grid-template-columns:minmax(0,1fr);gap:14px}.row{grid-template-columns:56px minmax(0,1fr);gap:16px}.row>div:nth-child(n+3){grid-column:2}}
@@ -452,49 +459,49 @@ footer .brand[style]{color:var(--foot-head)!important}
       <article class="row" id="facettes">
         <div><span class="chip" style="--c1:#ffffff;--c3:#ebe3d2"></span><b class="code">BL1</b></div>
         <div><h3>Veneers and Hollywood smile</h3></div>
-        <div><p>e.max veneers about 0.2&nbsp;mm thick, bonded without grinding the enamel when the case allows (the “no-prep” technique), or zirconia crowns. Your smile is first simulated with Digital Smile Design; Dr&nbsp;Nabi designs and makes his veneers himself, then Fayçal, our head dental technician, carries out the MiYO finish and glazing in the mouth to avoid the “piano keys” look. Ceramic does not stain from coffee, tea or tobacco. Allow about 10&nbsp;days in Oran, keeping yourself available for the clinic.</p></div>
+        <div><p class="tsum">0.2&nbsp;mm e.max veneers, bonded without grinding when the case allows. About 10&nbsp;days in Oran.</p><details class="more"><summary>Read the details</summary><p>e.max veneers about 0.2&nbsp;mm thick, bonded without grinding the enamel when the case allows (the “no-prep” technique), or zirconia crowns. Your smile is first simulated with Digital Smile Design; Dr&nbsp;Nabi designs and makes his veneers himself, then Fayçal, our head dental technician, carries out the MiYO finish and glazing in the mouth to avoid the “piano keys” look. Ceramic does not stain from coffee, tea or tobacco. Allow about 10&nbsp;days in Oran, keeping yourself available for the clinic.</p></details></div>
         <div class="who"><b>Dr&nbsp;Nabi</b>e.max (Ivoclar), White Peaks or Amann Girrbach zirconia, MiYO finish</div>
       </article>
       <article class="row" id="soins-bio">
         <div><span class="chip" style="--c1:#fdfaf3;--c3:#e8dabd"></span><b class="code">B0</b></div>
         <div><h3>Biomimetic dentistry</h3></div>
-        <div><p>Treating teeth without destroying them: root canal treatment under an operating microscope to save teeth that are often written off elsewhere, all treatment carried out under rubber dam, layered nano-hybrid composites, and ceramic inlays or onlays milled on site. This care can be carried out during the same stay as your main treatment.</p></div>
+        <div><p class="tsum">Saving your teeth under the microscope, during the same stay as your main treatment.</p><details class="more"><summary>Read the details</summary><p>Treating teeth without destroying them: root canal treatment under an operating microscope to save teeth that are often written off elsewhere, all treatment carried out under rubber dam, layered nano-hybrid composites, and ceramic inlays or onlays milled on site. This care can be carried out during the same stay as your main treatment.</p></details></div>
         <div class="who"><ul><li>Operating microscope</li><li>CAD/CAM inlays and onlays</li></ul></div>
       </article>
       <article class="row" id="greffe">
         <div><span class="chip" style="--c1:#fcf9f2;--c3:#e6d6b5"></span><b class="code">B1</b></div>
         <div><h3>Bone grafting and sinus lift</h3></div>
-        <div><p>No more waiting for months. Using guided bone regeneration (GBR), Dr Seddiki rebuilds missing bone volume to give the implant solid stability. In most of our cases, the extraction, bone graft, implant placement and temporary crown are done in a single procedure. A blood test (vitamin D, calcium) is requested before the graft; a large sinus augmentation, on the other hand, requires a wait of 4 to 6&nbsp;months. <a href="https://drnabi-couturesmile.com/greffe-osseuse.html" style="font-weight:700;color:var(--ink)">See the protocol (French)</a></p></div>
+        <div><p class="tsum">Rebuilding missing bone, most often in a single procedure with the implant.</p><details class="more"><summary>Read the details</summary><p>No more waiting for months. Using guided bone regeneration (GBR), Dr Seddiki rebuilds missing bone volume to give the implant solid stability. In most of our cases, the extraction, bone graft, implant placement and temporary crown are done in a single procedure. A blood test (vitamin D, calcium) is requested before the graft; a large sinus augmentation, on the other hand, requires a wait of 4 to 6&nbsp;months. <a href="https://drnabi-couturesmile.com/greffe-osseuse.html" style="font-weight:700;color:var(--ink)">See the protocol (French)</a></p></details></div>
         <div class="who"><b>Dr&nbsp;Seddiki</b>Bio-Oss or autogenous bone, PRF, sterile operating theatre</div>
       </article>
       <article class="row" id="implant">
         <div><span class="chip" style="--c1:#fbf7ee;--c3:#e2cfa9"></span><b class="code">A1</b></div>
         <div><h3>Single implant</h3></div>
-        <div><p>Replace a tooth without grinding down the neighbouring teeth, as a bridge requires. When the bone and gum allow, the implant is placed without incision or stitches (flapless), using a 3D-printed surgical guide or the Navident navigation system. Placement takes 10 to 15&nbsp;minutes and most patients are back at work the next day. After about two months of healing, the zirconia crown is made in our laboratory and screw-retained: no cement under the gum, and your dentist can still remove it.</p></div>
+        <div><p class="tsum">A tooth replaced without grinding its neighbours, placed in 10 to 15&nbsp;minutes.</p><details class="more"><summary>Read the details</summary><p>Replace a tooth without grinding down the neighbouring teeth, as a bridge requires. When the bone and gum allow, the implant is placed without incision or stitches (flapless), using a 3D-printed surgical guide or the Navident navigation system. Placement takes 10 to 15&nbsp;minutes and most patients are back at work the next day. After about two months of healing, the zirconia crown is made in our laboratory and screw-retained: no cement under the gum, and your dentist can still remove it.</p></details></div>
         <div class="who"><ul><li>MegaGen implants, XPEED surface</li><li>Screw-retained zirconia crown</li><li>Implant passport provided</li></ul></div>
       </article>
       <article class="row" id="gouttieres">
         <div><span class="chip" style="--c1:#f8f4ea;--c3:#ddc79d"></span><b class="code">B2</b></div>
         <div><h3>3D aligners</h3></div>
-        <div><p>Teeth straightening with clear aligners, designed and 3D-printed on site from a digital impression, with no brackets or wires. For adults and teenagers alike: you wear them about 22&nbsp;hours a day and take them out to eat and brush your teeth. Treatment usually lasts 6 to 18&nbsp;months, followed by a retention phase. You are shown a simulation of the result before you start.</p></div>
+        <div><p class="tsum">Clear aligners printed on site, with no brackets or wires.</p><details class="more"><summary>Read the details</summary><p>Teeth straightening with clear aligners, designed and 3D-printed on site from a digital impression, with no brackets or wires. For adults and teenagers alike: you wear them about 22&nbsp;hours a day and take them out to eat and brush your teeth. Treatment usually lasts 6 to 18&nbsp;months, followed by a retention phase. You are shown a simulation of the result before you start.</p></details></div>
         <div class="who"><ul><li>Regular check-ups</li><li>In liaison with Dr&nbsp;Brixi’s orthodontic unit, 100&nbsp;m away</li></ul></div>
       </article>
       <article class="row" id="clip">
         <div><span class="chip" style="--c1:#f8f1e1;--c3:#d8c094"></span><b class="code">C1</b></div>
         <div><h3>Implant-stabilised snap-on denture</h3></div>
-        <div><p>A more affordable option than All-on-6: your denture clips onto 2 to 4&nbsp;implants (4 are often preferred). No more adhesive: it no longer moves and you can sleep with it in. Your current denture can sometimes be adapted. The nylon inserts are replaced roughly every 12 to 18&nbsp;months.</p></div>
+        <div><p class="tsum">Your denture clips onto 2 to 4&nbsp;implants: it no longer moves.</p><details class="more"><summary>Read the details</summary><p>A more affordable option than All-on-6: your denture clips onto 2 to 4&nbsp;implants (4 are often preferred). No more adhesive: it no longer moves and you can sleep with it in. Your current denture can sometimes be adapted. The nylon inserts are replaced roughly every 12 to 18&nbsp;months.</p></details></div>
         <div class="who"><ul><li>Locator-type attachments</li><li>Dr&nbsp;Brixi’s removable prosthetics laboratory</li></ul></div>
       </article>
       <article class="row" id="allon6">
         <div><span class="chip" style="--c1:#f9f2e3;--c3:#d9bf8e"></span><b class="code">A2</b></div>
         <div><h3>All-on-6</h3></div>
-        <div><p>A full arch of fixed teeth on six implants (or four, depending on the bone). Fixed temporary teeth can be fitted 24 to 48&nbsp;hours after surgery if implant stability allows, with a semi-liquid diet for a few weeks; if not, we fit a removable temporary. Perfect final teeth in 24&nbsp;hours do not exist. The final zirconia bridge is screw-retained on the implants and reinforced with a titanium bar, after up to six try-ins.</p></div>
+        <div><p class="tsum">A full arch of fixed teeth on six implants, in 2 to 3&nbsp;stays.</p><details class="more"><summary>Read the details</summary><p>A full arch of fixed teeth on six implants (or four, depending on the bone). Fixed temporary teeth can be fitted 24 to 48&nbsp;hours after surgery if implant stability allows, with a semi-liquid diet for a few weeks; if not, we fit a removable temporary. Perfect final teeth in 24&nbsp;hours do not exist. The final zirconia bridge is screw-retained on the implants and reinforced with a titanium bar, after up to six try-ins.</p></details></div>
         <div class="who"><ul><li>Medit i900 and photogrammetry</li><li>White Peaks or Amann Girrbach zirconia</li><li>2 to 3 trips</li></ul></div>
       </article>
       <article class="row" id="zygo">
         <div><span class="chip" style="--c1:#f7efdf;--c3:#d1b17a"></span><b class="code">A3</b></div>
         <div><h3>Zygomatic and basal implants</h3></div>
-        <div><p>For patients who have been told they no longer have enough bone. Zygomatic, pterygoid, trans-sinus, trans-nasal or custom subperiosteal implants, often with immediate loading. They are placed under local anaesthesia, with MEOPA (nitrous oxide sedation) or under general anaesthesia in the operating theatre, supervised by anaesthesia and intensive care doctors. Blood tests and PRF on site.</p></div>
+        <div><p class="tsum">Implants even when you have been told you no longer have enough bone.</p><details class="more"><summary>Read the details</summary><p>For patients who have been told they no longer have enough bone. Zygomatic, pterygoid, trans-sinus, trans-nasal or custom subperiosteal implants, often with immediate loading. They are placed under local anaesthesia, with MEOPA (nitrous oxide sedation) or under general anaesthesia in the operating theatre, supervised by anaesthesia and intensive care doctors. Blood tests and PRF on site.</p></details></div>
         <div class="who"><b>Dr&nbsp;Seddiki</b>Anti-swelling protocol and post-operative kit (antibiotics, painkillers, ice packs) covered by the clinic</div>
       </article>
     </div>
@@ -803,6 +810,8 @@ footer .brand[style]{color:var(--foot-head)!important}
     if (!reel.querySelector('iframe')) reel.click();
     reel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   }));
+  const openRow = () => { const r = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); const d = r && r.classList.contains('row') && r.querySelector('details.more'); if (d) d.open = true; };
+  addEventListener('hashchange', openRow); openRow();
   f.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
